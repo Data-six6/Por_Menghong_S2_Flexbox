@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        color: aliceblue;
+    }
+    .container{
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        gap: 1em;
+        padding: 1em;
+        
+    }
+     header{
+        padding: 1em;
+        background-color:#1e90ff ;
+        height: 4em;
+        border-radius: 0.5em;
+        box-shadow:2px 2px  #0077ea;
+        
+     }
+     .middle{
+        display: flex;
+        justify-content: space-evenly;
+        gap: 1em;
+        flex-grow:1;
+
+     }
+     main{
+         background-color: #3cb371;
+         border-radius: 0.5em;
+         flex-grow: 2;
+         padding: 1em;
+         box-shadow:2px 2px #2f8d59;
+     }
+     .item{
+        background-color:#2f8d59;
+        height: 3em;
+        width: 3em;
+        text-align: center;
+        border-radius: 0.5em;
+        box-shadow:2px 2px #226741;
+
+     }
+     aside{
+       background-color: #ff6347;
+       border-radius: 0.5em;
+       flex-grow: 1;
+       width: 15em;
+       text-align: center;
+       padding: 1em;
+       box-shadow:2px 2px#e02200;
+       
+     }
+     footer{
+        padding: 1em;
+        background-color: #4169e1;
+        height: 4em;
+        border-radius: 0.5em;
+        box-shadow:2px 2px  #1d44b8;
+     }
+     .foritem{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1em;
+        align-content: space-evenly;
+        padding: 1em;
+     }
+</style>
+<body>
+    <div class="container">
+        <header>Header</header>
+        <div class="middle">
+            <main> 
+              <b>Main</b>
+              <div class="foritem">
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+                <div class="item " id="1">item</div>
+              </div>
+              
+            </main>
+            <aside> sidebar</aside>
+        </div>
+        <footer>footer</footer>
+    </div>
+    
+    
+</body>
+</html>
